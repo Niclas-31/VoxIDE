@@ -1,0 +1,12 @@
+.gradle
+.idea/
+build/
+.intellijPlatform
+!**/src/main/**/build/
+!**/src/test/**/build/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/

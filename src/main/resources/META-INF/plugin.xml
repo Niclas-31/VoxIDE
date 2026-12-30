@@ -1,0 +1,35 @@
+<idea-plugin>
+    <id>com.voxoria.voxide</id>
+
+    <name>VoxIDE</name>
+
+    <vendor email="contact@voxoria.com"
+            url="https://niclas-31.github.io/voxoria-dev.github.io/">
+        Voxoria Studio
+    </vendor>
+
+    <description>
+        <![CDATA[
+        <h2>VoxIDE</h2>
+
+        <p>
+            VoxIDE is a developer productivity plugin
+            developed by Voxoria Studio for IntelliJ IDEA.
+        </p>
+
+        <p>
+            Providing useful tools and extensions to
+            improve the development workflow.
+        </p>
+        ]]>
+    </description>
+
+    <idea-version since-build="263"/>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
+
+    <actions>
+    </actions>
+
+</idea-plugin>
