@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.code.string;
+package com.voxoria.voxide.developer.tools.code;
 
 import java.util.Locale;
 

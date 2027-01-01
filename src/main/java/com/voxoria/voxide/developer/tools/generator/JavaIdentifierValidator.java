@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.generator.validation;
+package com.voxoria.voxide.developer.tools.generator;
 
 import javax.lang.model.SourceVersion;
 

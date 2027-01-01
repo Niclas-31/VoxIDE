@@ -1,9 +1,9 @@
-package com.voxoria.voxide.ui.dashboard;
+package com.voxoria.voxide.ui;
 
+import com.intellij.ui.JBColor;
 import com.intellij.ui.components.JBLabel;
 import com.intellij.ui.components.JBPanel;
 import com.intellij.util.ui.JBUI;
-import com.voxoria.voxide.ui.theme.VoxIDETheme;
 
 import javax.swing.*;
 import java.awt.*;
@@ -17,7 +17,7 @@ public class VoxIDEDashboard extends JBPanel<VoxIDEDashboard> {
         this.onNavigation = onNavigation;
 
         setLayout(new BorderLayout(0, 24));
-        setBackground(VoxIDETheme.BACKGROUND);
+        setBackground(new JBColor(new Color(245, 246, 248), new Color(43, 45, 48)));
         setBorder(JBUI.Borders.empty(24));
 
         add(createHeader(), BorderLayout.NORTH);
@@ -34,7 +34,7 @@ public class VoxIDEDashboard extends JBPanel<VoxIDEDashboard> {
 
         JBLabel subtitle = new JBLabel("Your development workspace by Voxoria Studio.");
 
-        subtitle.setForeground(VoxIDETheme.SECONDARY_TEXT);
+        subtitle.setForeground(new JBColor(new Color(110, 115, 125), new Color(160, 165, 175)));
 
         panel.add(title);
         panel.add(Box.createVerticalStrut(8));
@@ -61,17 +61,23 @@ public class VoxIDEDashboard extends JBPanel<VoxIDEDashboard> {
     private JPanel createCard(String title, String description, String pageId) {
         JPanel card = new JPanel();
         card.setLayout(new BoxLayout(card, BoxLayout.Y_AXIS));
-        card.setBackground(VoxIDETheme.PANEL_BACKGROUND);
+        card.setBackground(new JBColor(Color.WHITE, new Color(50, 52, 55)));
 
         card.setBorder(JBUI.Borders.compound(
-                JBUI.Borders.customLine(VoxIDETheme.BORDER), JBUI.Borders.empty(16)));
+                JBUI.Borders.customLine(
+                        new JBColor(
+                                new Color(220, 222, 226),
+                                new Color(70, 72, 76)
+                        )
+                ),
+                JBUI.Borders.empty(16)));
 
         JBLabel cardTitle = new JBLabel(title);
         cardTitle.setFont(cardTitle.getFont().deriveFont(Font.BOLD, 15f));
 
         JBLabel cardDescription = new JBLabel("<html><body style='width:180px'>" + description + "</body></html>");
 
-        cardDescription.setForeground(VoxIDETheme.SECONDARY_TEXT);
+        cardDescription.setForeground(new JBColor(new Color(110, 115, 125), new Color(160, 165, 175)));
 
         JButton openButton = new JButton("Open");
 

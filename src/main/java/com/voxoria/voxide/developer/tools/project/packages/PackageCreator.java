@@ -3,7 +3,7 @@ package com.voxoria.voxide.developer.tools.project.packages;
 import com.intellij.openapi.command.WriteCommandAction;
 import com.intellij.openapi.project.Project;
 import com.intellij.psi.PsiDirectory;
-import com.voxoria.voxide.developer.tools.generator.validation.JavaIdentifierValidator;
+import com.voxoria.voxide.developer.tools.generator.JavaIdentifierValidator;
 
 import java.util.Objects;
 

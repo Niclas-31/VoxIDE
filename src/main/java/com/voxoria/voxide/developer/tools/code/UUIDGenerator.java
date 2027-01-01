@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.code.uuid;
+package com.voxoria.voxide.developer.tools.code;
 
 import java.util.List;
 import java.util.UUID;

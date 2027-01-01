@@ -1,4 +1,4 @@
-package com.voxoria.voxide.ui.main;
+package com.voxoria.voxide.ui;
 
 import com.intellij.ui.JBColor;
 import com.intellij.ui.components.JBLabel;

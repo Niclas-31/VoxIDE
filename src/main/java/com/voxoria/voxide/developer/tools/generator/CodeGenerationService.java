@@ -6,8 +6,6 @@ import java.util.List;
 
 public final class CodeGenerationService {
 
-    private CodeGenerationService() {}
-
     public static String generate(
             GeneratorType type,
             String packageName,

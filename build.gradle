@@ -21,6 +21,7 @@ dependencies {
 
     intellijPlatform {
         intellijIdea('2026.3')
+        bundledPlugin("com.intellij.java")
     }
 }
 

@@ -33,6 +33,8 @@
                 factoryClass="com.voxoria.voxide.ui.VoxIDEToolWindowFactory"/>
     </extensions>
 
+    <depends>com.intellij.modules.java</depends>
+
     <actions>
     </actions>
 

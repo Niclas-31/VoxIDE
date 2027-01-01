@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.code.hash;
+package com.voxoria.voxide.developer.tools.code;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;

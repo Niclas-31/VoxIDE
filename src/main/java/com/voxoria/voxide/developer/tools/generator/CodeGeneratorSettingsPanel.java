@@ -24,8 +24,7 @@ public final class CodeGeneratorSettingsPanel extends JPanel {
 
     private final JTextArea componentsArea = new JTextArea(5, 20);
 
-    private final JPanel specificFieldsPanel =
-            new JPanel(new GridBagLayout());
+    private final JPanel specificFieldsPanel = new JPanel(new GridBagLayout());
 
     public CodeGeneratorSettingsPanel() {
         setLayout(new GridBagLayout());

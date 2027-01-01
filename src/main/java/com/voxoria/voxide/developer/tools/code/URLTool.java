@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.code.url;
+package com.voxoria.voxide.developer.tools.code;
 
 import java.net.URLDecoder;
 import java.net.URLEncoder;

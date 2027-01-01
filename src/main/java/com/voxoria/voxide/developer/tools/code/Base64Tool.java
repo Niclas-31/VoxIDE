@@ -1,4 +1,4 @@
-package com.voxoria.voxide.developer.tools.code.base64;
+package com.voxoria.voxide.developer.tools.code;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;
