@@ -27,6 +27,10 @@
     <idea-version since-build="263"/>
 
     <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="VoxIDE"
+                anchor="left"
+                factoryClass="com.voxoria.voxide.ui.VoxIDEToolWindowFactory"/>
     </extensions>
 
     <actions>
