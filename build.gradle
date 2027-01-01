@@ -3,7 +3,7 @@ plugins {
     id 'org.jetbrains.intellij.platform' version '2.20.1'
 }
 
-group = 'com.voxide'
+group = 'com.voxoria.voxide'
 version = '1.0.0'
 
 repositories {
